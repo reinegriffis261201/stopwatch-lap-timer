@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Stopwatch & Lap Timer — precise stopwatch with lap splits, fastest/slowest lap, keyboard shortcuts, right in your browser.">
+<title>Stopwatch & Lap Timer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="badge">⏱️ Timing · No account needed</span>
+<h1>Stopwatch <span>&amp; Lap Timer</span></h1>
+<p>Start, lap, pause — with split times and fastest/slowest lap highlighted.<br><em>Đồng hồ bấm giờ kèm ghi vòng (lap), phím tắt Space / L / R.</em></p>
+<div class="stats">
+<div class="stat"><b id="statLaps">0</b><span>laps</span></div>
+<div class="stat"><b id="statFast">—</b><span>fastest lap</span></div>
+<div class="stat"><b id="statSlow">—</b><span>slowest lap</span></div>
+<div class="stat"><b id="statAvg">—</b><span>average lap</span></div>
+</div>
+</header>
+<main>
+<section class="card">
+<div class="display" id="display" aria-live="off">00:00.00</div>
+<p class="muted center" id="stateLine">Ready. Press Space or Start.</p>
+<div class="btn-row center">
+<button class="btn primary" id="startBtn" type="button">Start</button>
+<button class="btn" id="lapBtn" type="button" disabled>Lap</button>
+<button class="btn" id="resetBtn" type="button">Reset</button>
+<button class="btn" id="copyBtn" type="button">Copy laps</button>
+</div>
+<p class="muted center" id="copyNote"></p>
+</section>
+<section class="card">
+<h2>Laps</h2>
+<ul class="laps" id="lapList"></ul>
+<p class="muted" id="emptyNote">No laps yet — laps you record appear here, newest first.</p>
+</section>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

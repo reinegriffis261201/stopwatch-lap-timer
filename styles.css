@@ -1,0 +1,28 @@
+:root{--bg:#eff6ff;--card:#fff;--ink:#1f2937;--muted:#6b7280;--accent:#2563eb;--accent2:#06b6d4;--line:#bfdbfe;--good:#16a34a;--bad:#dc2626}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:linear-gradient(160deg,var(--bg),#e0f2fe);color:var(--ink)}
+.wrap{max-width:860px;margin:0 auto;padding:32px 16px 56px}
+.hero{text-align:center;margin-bottom:24px}
+.badge{display:inline-block;background:#dbeafe;color:#1e40af;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600}
+h1{font-size:42px;margin:14px 0 8px}
+h1 span{color:var(--accent)}
+.hero p{color:var(--muted);line-height:1.6;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 8px}
+.stat b{display:block;font-size:22px;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{font-size:12px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 6px 24px rgba(37,99,235,.08)}
+.card h2{margin:0 0 16px;font-size:20px}
+.display{font-size:72px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:1px;padding:18px 0 4px}
+.center{text-align:center;justify-content:center}
+.muted{color:var(--muted);font-size:14px;line-height:1.6}
+.btn-row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px 26px;cursor:pointer;font-size:16px;font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.laps{list-style:none;margin:0;padding:0}
+.laps li{display:flex;justify-content:space-between;padding:10px 6px;border-bottom:1px solid #eff6ff;font-variant-numeric:tabular-nums}
+.laps li:last-child{border-bottom:none}
+.laps .fast{color:var(--good);font-weight:700}
+.laps .slow{color:var(--bad);font-weight:700}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:34px}.display{font-size:52px}}
